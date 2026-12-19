@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" data-ar="العربية التقنية للتدريب — شركة تدريب وتعليم واستشارات ذات مسؤولية محدودة. سجل تجاري 1835، بطاقة ضريبية 760/833/141." data-en="Arab Technical Training Co. LLC — training, education and consulting. CR 1835, tax card 760/833/141." content="العربية التقنية للتدريب — شركة تدريب وتعليم واستشارات ذات مسؤولية محدودة. سجل تجاري 1835، بطاقة ضريبية 760/833/141." />
+  <title data-ar="العربية التقنية للتدريب | تدريب واستشارات" data-en="Arab Technical Training | Training &amp; Consulting">العربية التقنية للتدريب | تدريب واستشارات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-ar="تخطَّ إلى المحتوى" data-en="Skip to content">تخطَّ إلى المحتوى</a>
+
+  <!-- ===== Identity icons (top-left) ===== -->
+  <div class="identity-bar">
+    <div class="container identity-inner">
+      <div class="identity-chips">
+        <a class="identity-chip identity-chip-center" href="#services" title="مركز العربية التقنية للتدريب">
+          <span class="identity-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M9 4h6a2 2 0 0 1 2 2v2h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h3V6a2 2 0 0 1 2-2Zm0 4h6V6H9v2Z"/></svg>
+          </span>
+          <span data-ar="مركز تدريب العربية" data-en="Arab Training Centre">مركز تدريب العربية</span>
+        </a>
+        <a class="identity-chip identity-chip-school" href="#school" title="مدرسة العربية التقنية الثانوية">
+          <span class="identity-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3 1 8l11 5 9-4.1V15h2V8L12 3Zm-6 9.2V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.8l-6 2.7-6-2.7Z"/></svg>
+          </span>
+          <span data-ar="مدرسة العربية الثانوية" data-en="Arab Secondary School">مدرسة العربية الثانوية</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="الرئيسية">
+        <img class="brand-logo" src="assets/logo.jpg" alt="شركة العربية التقنية للتدريب | Arab Technical Training Co." />
+        <span class="brand-name" data-ar="العربية التقنية للتدريب" data-en="Arab Technical Training">العربية التقنية للتدريب</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="القائمة الرئيسية">
+        <a href="#about" data-ar="من نحن" data-en="About">من نحن</a>
+        <a href="#school" data-ar="المدرسة" data-en="School">المدرسة</a>
+        <a href="#vision" data-ar="رؤيتنا" data-en="Vision">رؤيتنا</a>
+        <a href="#services" data-ar="برامجنا" data-en="Programs">برامجنا</a>
+        <a href="#licenses" data-ar="التراخيص" data-en="Licences">التراخيص</a>
+        <a href="#process" data-ar="كيف نعمل" data-en="Process">كيف نعمل</a>
+        <a href="#why" data-ar="لماذا نحن" data-en="Why us">لماذا نحن</a>
+        <a href="#register" data-ar="التسجيل" data-en="Register">التسجيل</a>
+        <a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Change language">
+          <span class="lang-current" id="lang-current">EN</span>
+        </button>
+        <a class="btn btn-sm btn-primary header-cta" href="#register" data-ar="سجّل الآن" data-en="Register now">سجّل الآن</a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="القائمة">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow" data-ar="أكبر مجمع تدريب مهني بالمنيا · سجل تجاري 1835" data-en="Minya's largest vocational training complex · CR 1835">أكبر مجمع تدريب مهني بالمنيا · سجل تجاري 1835</span>
+          <h1 id="hero-title" data-ar="نبني مهارات فريقك بـ<strong>تدريب عملي</strong> واستشارات تحدث فرق." data-en="We build your team's skills with <strong>practical training</strong> and consulting that makes a difference.">نبني مهارات فريقك بـ<strong>تدريب عملي</strong> واستشارات تحدث فرق.</h1>
+          <p class="hero-lead" data-ar="العربية التقنية للتدريب: تدريب وتعليم واستشارات. نحلل احتياجك، نصمم لك برنامجاً مناسباً، ونتابع معك حتى يتحول التعلّم إلى أداء حقيقي في العمل." data-en="Arab Technical Training: training, education and consulting. We analyse your needs, design the right programme, and follow through until learning becomes real performance at work.">العربية التقنية للتدريب: تدريب وتعليم واستشارات. نحلل احتياجك، نصمم لك برنامجاً مناسباً، ونتابع معك حتى يتحول التعلّم إلى أداء حقيقي في العمل.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#register" data-ar="سجل الان" data-en="Register now">سجل الان</a>
+            <a class="btn btn-outline" href="#services" data-ar="استعرض برامجنا" data-en="Explore our programs">استعرض برامجنا</a>
+            <a class="btn btn-quality" href="#quality-assurance">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6l-8-4Zm-1.2 13-3-3 1.4-1.4 1.6 1.6 4.4-4.4 1.4 1.4-5.8 5.8Z"/></svg>
+              <span data-ar="ضمان الجودة" data-en="Quality assurance">ضمان الجودة</span>
+            </a>
+            <a class="btn btn-whatsapp" href="https://wa.me/201063147980" target="_blank" rel="noopener noreferrer" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
+          </div>
+          <ul class="hero-points">
+            <li data-ar="تحليل احتياجك قبل أي برنامج" data-en="We analyse your needs before any programme">تحليل احتياجك قبل أي برنامج</li>
+            <li data-ar="محتوى مخصص لفريقك وواقع عملك" data-en="Content tailored to your team and your work">محتوى مخصص لفريقك وواقع عملك</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-card card-main">
+            <span class="visual-label" data-ar="رحلة التدريب" data-en="The training journey">رحلة التدريب</span>
+            <strong class="visual-value journey-value" data-ar="من الاحتياج إلى الإتقان" data-en="From need to mastery">من الاحتياج إلى الإتقان</strong>
+            <div class="mini-chart"><i style="height:35%"></i><i style="height:55%"></i><i style="height:75%"></i><i style="height:100%"></i></div>
+            <div class="journey-labels">
+              <span data-ar="تحليل" data-en="Analyse">تحليل</span>
+              <span data-ar="تصميم" data-en="Design">تصميم</span>
+              <span data-ar="تنفيذ" data-en="Deliver">تنفيذ</span>
+              <span data-ar="تقييم" data-en="Review">تقييم</span>
+            </div>
+            <span class="visual-note" data-ar="خطوات واضحة في كل برنامج" data-en="Clear steps in every programme">خطوات واضحة في كل برنامج</span>
+          </div>
+          <div class="visual-card card-float">
+            <span class="float-icon">✓</span>
+            <span data-ar="سجل تجاري" data-en="Commercial registration">سجل تجاري</span>
+            <strong>1835</strong>
+          </div>
+          <div class="visual-dots"></div>
+        </div>
+      </div>
+
+      <div class="container trust-strip">
+        <span data-ar="مجالات التدريب" data-en="Training fields">مجالات التدريب</span>
+        <div class="trust-logos" aria-label="مجالات التدريب">
+          <span data-ar="التدريب الحرفي" data-en="Craft training">التدريب الحرفي</span>
+          <span data-ar="التدريب المهني" data-en="Vocational training">التدريب المهني</span>
+          <span data-ar="التدريب التقني" data-en="Technical training">التدريب التقني</span>
+          <span data-ar="التعليم الإلكتروني" data-en="E-learning">التعليم الإلكتروني</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="about-panel">
+            <span class="panel-number">01</span>
+            <p data-ar="نبدأ بتحليل المهارات المطلوبة والفجوة الحقيقية، مش بس باختيار موضوع تدريب جاهز." data-en="We start by analysing the skills needed and the real gap — not just picking an off-the-shelf training topic.">نبدأ بتحليل المهارات المطلوبة والفجوة الحقيقية، مش بس باختيار موضوع تدريب جاهز.</p>
+            <div class="panel-line"><span data-ar="تحليل المهارات" data-en="Skill analysis">تحليل المهارات</span><span data-ar="تصميم البرنامج" data-en="Programme design">تصميم البرنامج</span><span data-ar="تدريب تطبيقي" data-en="Hands-on training">تدريب تطبيقي</span></div>
+          </div>
+          <div class="about-badge"><strong>LLC</strong><span data-ar="شركة ذات مسؤولية محدودة" data-en="Limited liability company">شركة ذات مسؤولية محدودة</span></div>
+        </div>
+        <div class="about-copy reveal">
+          <span class="section-tag" data-ar="من نحن" data-en="About us">من نحن</span>
+          <h2 data-ar="شريكك في بناء مهارات فريقك." data-en="Your partner in building your team's skills.">شريكك في بناء مهارات فريقك.</h2>
+          <p data-ar="العربية التقنية للتدريب شركة ذات مسؤولية محدودة تعمل في التدريب والتعليم والاستشارات. نقدم برامج عملية مصممة حسب احتياج كل جهة، ونرافق الفرق من تحليل الاحتياج حتى التقييم والمتابعة. سجلنا التجاري 1835 وبطاقتنا الضريبية 760/833/141." data-en="Arab Technical Training Co. LLC works in training, education and consulting. We deliver practical programmes designed around each organisation's needs and accompany teams from needs analysis through evaluation and follow-up. Commercial registration 1835; tax card 760/833/141.">العربية التقنية للتدريب شركة ذات مسؤولية محدودة تعمل في التدريب والتعليم والاستشارات. نقدم برامج عملية مصممة حسب احتياج كل جهة، ونرافق الفرق من تحليل الاحتياج حتى التقييم والمتابعة. سجلنا التجاري 1835 وبطاقتنا الضريبية 760/833/141.</p>
+          <ul class="check-list">
+            <li data-ar="برامج مخصصة حسب احتياج الفريق وطبيعة العمل" data-en="Programmes tailored to the team and the nature of the work">برامج مخصصة حسب احتياج الفريق وطبيعة العمل</li>
+            <li data-ar="تدريب تطبيقي بأمثلة وتمارين من واقع العمل" data-en="Hands-on training with real-work examples and exercises">تدريب تطبيقي بأمثلة وتمارين من واقع العمل</li>
+            <li data-ar="تقييم ومتابعة بعد انتهاء البرنامج" data-en="Evaluation and follow-up after the programme ends">تقييم ومتابعة بعد انتهاء البرنامج</li>
+          </ul>
+          <a class="text-link" href="#services" data-ar="اعرف برامجنا ←" data-en="See our programs →">اعرف برامجنا ←</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Vision & Mission ===== -->
+    <section class="section section-alt" id="vision">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-ar="رؤيتنا ورسالتنا" data-en="Our vision &amp; mission">رؤيتنا ورسالتنا</span>
+          <h2 data-ar="إلى أين نهدف، ولماذا نعمل." data-en="Where we aim, and why we work.">إلى أين نهدف، ولماذا نعمل.</h2>
+        </div>
+        <div class="vision-grid">
+          <article class="vision-card reveal">
+            <span class="icon-box">◈</span>
+            <h3 data-ar="رؤيتنا" data-en="Our vision">رؤيتنا</h3>
+            <p data-ar="تطوير قدرات المورد البشري من خلال برامج تدريبية وفق معايير الجودة، مع تقديم استشارات فنية وعلمية لمراكز التدريب، وإعلاء قيمة المسئولية المجتمعية بالشراكة مع المؤسسات المختلفة ومنظمات المجتمع المدني." data-en="Developing human resources through training programmes built on quality standards, offering technical and scientific consulting to training centres, and promoting social responsibility in partnership with a wide range of institutions and civil society organisations.">تطوير قدرات المورد البشري من خلال برامج تدريبية وفق معايير الجودة، مع تقديم استشارات فنية وعلمية لمراكز التدريب، وإعلاء قيمة المسئولية المجتمعية بالشراكة مع المؤسسات المختلفة ومنظمات المجتمع المدني.</p>
+          </article>
+          <article class="vision-card reveal">
+            <span class="icon-box">✦</span>
+            <h3 data-ar="رسالتنا" data-en="Our mission">رسالتنا</h3>
+            <ul class="mission-list">
+              <li data-ar="تطبيق معايير الجودة على جميع الإجراءات والخدمات المقدمة." data-en="Apply quality standards to all procedures and services provided.">تطبيق معايير الجودة على جميع الإجراءات والخدمات المقدمة.</li>
+              <li data-ar="تلبية الاحتياجات التدريبية لجميع فئات المجتمع." data-en="Meet the training needs of all segments of society.">تلبية الاحتياجات التدريبية لجميع فئات المجتمع.</li>
+              <li data-ar="بناء قدرات العاملين وفقاً لمتطلبات ومهارات العمل." data-en="Build employees' capabilities in line with job requirements and skills.">بناء قدرات العاملين وفقاً لمتطلبات ومهارات العمل.</li>
+              <li data-ar="تأهيل كوادر مدربين من المعنيين في كافة المجالات." data-en="Qualify competent trainers and personnel across all fields.">تأهيل كوادر مدربين من المعنيين في كافة المجالات.</li>
+              <li data-ar="تنفيذ برامج تنمية مهنية بشرية ولغات وحاسب آلي للعاملين بالتعليم." data-en="Implement human, language and computer-skills development programmes for education employees.">تنفيذ برامج تنمية مهنية بشرية ولغات وحاسب آلي للعاملين بالتعليم.</li>
+              <li data-ar="توفير بيئة تدريبية محفزة وملهمة." data-en="Provide a motivating and inspiring training environment.">توفير بيئة تدريبية محفزة وملهمة.</li>
+              <li data-ar="الالتزام بتطبيق معايير وإجراءات الأمن والسلامة." data-en="Comply with security and safety standards and procedures.">الالتزام بتطبيق معايير وإجراءات الأمن والسلامة.</li>
+              <li data-ar="تقديم دعم فني واستشارات ودراسات فنية وعلمية لمراكز التدريب." data-en="Provide technical support, consulting and technical and scientific studies to training centres.">تقديم دعم فني واستشارات ودراسات فنية وعلمية لمراكز التدريب.</li>
+              <li data-ar="تعظيم دور تكنولوجيا المعلومات والاتصالات في التدريب العملي." data-en="Maximise the role of information and communication technology in practical training.">تعظيم دور تكنولوجيا المعلومات والاتصالات في التدريب العملي.</li>
+              <li data-ar="تفعيل الشراكة مع مؤسسات المجتمع والمنظمات الأهلية." data-en="Strengthen partnerships with community institutions and civil society organisations.">تفعيل الشراكة مع مؤسسات المجتمع والمنظمات الأهلية.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== School ===== -->
+    <section class="section section-alt" id="school">
+      <div class="container school-grid">
+        <div class="school-copy reveal">
+          <span class="section-tag" data-ar="التعليم" data-en="Education">التعليم</span>
+          <h2 data-ar="مدرسة العربية التقنية الثانوية للتكنولوجيا التطبيقية." data-en="Arab Technical Secondary School for Applied Technology.">مدرسة العربية التقنية الثانوية للتكنولوجيا التطبيقية.</h2>
+          <p data-ar="تعليم فني متخصص يجمع بين الدراسة والتطبيق العملي، لإعداد الطلاب لسوق العمل أو لاستكمال دراستهم في مجالات التكنولوجيا التطبيقية." data-en="Specialised technical education that combines study with hands-on practice, preparing students for the job market or for further study in applied technology.">تعليم فني متخصص يجمع بين الدراسة والتطبيق العملي، لإعداد الطلاب لسوق العمل أو لاستكمال دراستهم في مجالات التكنولوجيا التطبيقية.</p>
+          <ul class="check-list">
+            <li data-ar="تخصصات تكنولوجية عملية تناسب احتياجات سوق العمل" data-en="Practical technology specialisations aligned with labour-market needs">تخصصات تكنولوجية عملية تناسب احتياجات سوق العمل</li>
+            <li data-ar="منهج دراسي مدعوم بتدريب ميداني وتطبيقي" data-en="A curriculum supported by field and hands-on training">منهج دراسي مدعوم بتدريب ميداني وتطبيقي</li>
+            <li data-ar="إعداد الطالب لمهنة أو لمرحلة تعليمية تالية" data-en="Preparing each student for a profession or the next stage of education">إعداد الطالب لمهنة أو لمرحلة تعليمية تالية</li>
+          </ul>
+          <p class="school-accreditation">
+            <span class="accreditation-icon" aria-hidden="true">✓</span>
+            <span data-ar="اعتماد المدرسة من وزارة التربية والتعليم والتعليم الفني ووحدة التكنولوجيا التطبيقية" data-en="The school is accredited by the Ministry of Education and Technical Education and the Applied Technology Unit">اعتماد المدرسة من وزارة التربية والتعليم والتعليم الفني ووحدة التكنولوجيا التطبيقية</span>
+          </p>
+          <div class="school-actions">
+            <a class="btn btn-primary" href="https://www.facebook.com/alarabia.school.1/" target="_blank" rel="noopener noreferrer" data-ar="صفحة المدرسة على فيسبوك" data-en="School page on Facebook">صفحة المدرسة على فيسبوك</a>
+            <a class="btn btn-outline" href="#register" data-ar="سجّل في المدرسة" data-en="Register for the school">سجّل في المدرسة</a>
+          </div>
+        </div>
+
+        <div class="school-panel reveal">
+          <figure class="school-activity">
+            <img src="assets/school-activity.jpeg" alt="مدرسة العربية التقنية الثانوية للتكنولوجيا التطبيقية — نشاط المدرسة" loading="lazy" />
+            <figcaption data-ar="نشاط المدرسة" data-en="School activity">نشاط المدرسة</figcaption>
+          </figure>
+          <div class="school-panel-content">
+            <h3 data-ar="تخصصات المدرسة" data-en="School specialisations">تخصصات المدرسة</h3>
+            <div class="specialization-list">
+              <article class="specialization-card">
+                <span class="icon-box">◈</span>
+                <h4 data-ar="الذكاء الاصطناعي" data-en="Artificial intelligence">الذكاء الاصطناعي</h4>
+                <p data-ar="أساسيات البرمجة والبيانات والتفكير التحليلي، وإعداد الطالب لتطبيقات الذكاء الاصطناعي." data-en="Fundamentals of programming, data and analytical thinking, preparing students for AI applications.">أساسيات البرمجة والبيانات والتفكير التحليلي، وإعداد الطالب لتطبيقات الذكاء الاصطناعي.</p>
+              </article>
+              <article class="specialization-card">
+                <span class="icon-box">✚</span>
+                <h4 data-ar="مقدم الرعاية الصحية" data-en="Healthcare provider">مقدم الرعاية الصحية</h4>
+                <p data-ar="مهارات الرعاية والإسعافات الأولية والتعامل مع المرضى، لتأهيل الطالب للعمل في مجال الرعاية الصحية." data-en="Care, first-aid and patient-handling skills that qualify students to work in healthcare.">مهارات الرعاية والإسعافات الأولية والتعامل مع المرضى، لتأهيل الطالب للعمل في مجال الرعاية الصحية.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Services ===== -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="training-head-row">
+            <span class="training-icon-label"><span class="training-icon" aria-hidden="true">◈</span><span data-ar="التدريب" data-en="Training">التدريب</span></span>
+            <a class="training-fb-link" href="https://www.facebook.com/profile.php?id=100064159231800" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5h1.65V3.6A22 22 0 0 0 14.4 3.5c-2.4 0-4 1.45-4 4.1v2.3H7.7V13h2.7v8h3.1Z" /></svg>
+              <span data-ar="صفحة مركز التدريب على فيسبوك" data-en="Training centre on Facebook">صفحة مركز التدريب على فيسبوك</span>
+            </a>
+          </div>
+          <h2 data-ar="حلول تدريبية تناسب كل مرحلة من رحلة فريقك." data-en="Training solutions for every stage of your team's journey.">حلول تدريبية تناسب كل مرحلة من رحلة فريقك.</h2>
+          <p data-ar="من أول تقييم للمهارات حتى التطبيق داخل العمل." data-en="From the first skills assessment to on-the-job application.">من أول تقييم للمهارات حتى التطبيق داخل العمل.</p>
+        </div>
+
+        <div class="services-grid reveal">
+          <div class="training-media">
+            <figure class="training-activity">
+              <img src="assets/training-centre.jpeg" loading="lazy" data-alt-ar="مركز العربية التقنية للتدريب" data-alt-en="Arab Technical Training Centre" alt="مركز العربية التقنية للتدريب" />
+              <figcaption data-ar="مركز العربية التقنية للتدريب" data-en="Arab Technical Training Centre">مركز العربية التقنية للتدريب</figcaption>
+            </figure>
+            <figure class="training-activity">
+              <img src="assets/training-ministry.jpeg" loading="lazy" data-alt-ar="صورة من مركز التدريب" data-alt-en="Training centre photo" alt="صورة من مركز التدريب" />
+            </figure>
+            <figure class="training-activity training-activity-photo">
+              <img src="assets/training-ministry-2.jpeg" loading="lazy" data-alt-ar="صورة من مركز التدريب" data-alt-en="Training centre photo" alt="صورة من مركز التدريب" />
+            </figure>
+            <figure class="training-activity training-activity-photo">
+              <img src="assets/training-ministry-3.jpeg" loading="lazy" data-alt-ar="صورة من مركز التدريب" data-alt-en="Training centre photo" alt="صورة من مركز التدريب" />
+            </figure>
+            <figure class="training-activity training-activity-photo">
+              <img src="assets/training-ministry-4.jpeg" loading="lazy" data-alt-ar="صورة من مركز التدريب" data-alt-en="Training centre photo" alt="صورة من مركز التدريب" />
+            </figure>
+          </div>
+          <div class="services-content">
+            <div class="cards-grid">
+          <article class="service-card reveal">
+            <span class="icon-box">◈</span>
+            <h3 data-ar="التدريب المهني" data-en="Vocational training">التدريب المهني</h3>
+            <p data-ar="برامج عملية تؤهل المتدرب لسوق العمل بمهارات مهنية قابلة للتطبيق مباشرة." data-en="Practical programmes that qualify trainees for the job market with skills they can apply immediately.">برامج عملية تؤهل المتدرب لسوق العمل بمهارات مهنية قابلة للتطبيق مباشرة.</p>
+            <ul class="service-tags">
+              <li><a href="#health-services" data-ar="الخدمات الصحية" data-en="Health services">الخدمات الصحية</a></li>
+              <li><a href="#survey-construction" data-ar="المساحة والانشاءات" data-en="Surveying &amp; construction">المساحة والانشاءات</a></li>
+              <li><a href="#information-technology" data-ar="تكنولوجيا المعلومات" data-en="Information technology">تكنولوجيا المعلومات</a></li>
+            </ul>
+          </article>
+          <article class="service-card reveal">
+            <span class="icon-box">✂</span>
+            <h3 data-ar="التدريب الحرفي" data-en="Craft training">التدريب الحرفي</h3>
+            <p data-ar="برامج عملية في الحرف والصناعات اليدوية، تؤهل المتدرب بمهارات إنتاجية قابلة للتطبيق مباشرة." data-en="Practical programmes in crafts and handmade industries, equipping trainees with directly applicable production skills.">برامج عملية في الحرف والصناعات اليدوية، تؤهل المتدرب بمهارات إنتاجية قابلة للتطبيق مباشرة.</p>
+            <ul class="service-tags">
+              <li data-ar="الصناعات اليدوية" data-en="Handmade industries">الصناعات اليدوية</li>
+              <li data-ar="الصناعات الغذائية" data-en="Food industries">الصناعات الغذائية</li>
+              <li data-ar="الخياطة" data-en="Sewing &amp; tailoring">الخياطة</li>
+              <li data-ar="الهاند ميد والاكسسورات" data-en="Handmade &amp; accessories">الهاند ميد والاكسسورات</li>
+            </ul>
+          </article>
+          <article class="service-card reveal">
+            <span class="icon-box">↗</span>
+            <h3 data-ar="التدريب التقني" data-en="Technical training">التدريب التقني</h3>
+            <p data-ar="برامج عملية في الأنظمة والأدوات التقنية، من الأساسيات إلى المستويات المتقدمة." data-en="Practical programmes in technical systems and tools, from fundamentals to advanced levels.">برامج عملية في الأنظمة والأدوات التقنية، من الأساسيات إلى المستويات المتقدمة.</p>
+            <ul class="service-tags">
+              <li data-ar="الذكاء الاصطناعي" data-en="Artificial intelligence">الذكاء الاصطناعي</li>
+              <li data-ar="التحول الرقمي" data-en="Digital transformation">التحول الرقمي</li>
+              <li data-ar="الأمن السيبراني" data-en="Cybersecurity">الأمن السيبراني</li>
+            </ul>
+          </article>
+          <article class="service-card reveal">
+            <span class="icon-box">◎</span>
+            <h3 data-ar="منصة التعلم الإلكتروني" data-en="E-learning platform">منصة التعلم الإلكتروني</h3>
+            <p data-ar="التعلم بقى أقرب وأسهل: جلسات أونلاين ومواد تدريبية تتابعها من أي مكان." data-en="Learning is closer and easier: online sessions and materials you can follow from anywhere.">التعلم بقى أقرب وأسهل: جلسات أونلاين ومواد تدريبية تتابعها من أي مكان.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.syncpoint.arabeyatech" target="_blank" rel="noopener noreferrer" data-ar="▶ حمّل تطبيق العربية التقنية للتدريب من Google Play" data-en="▶ Download the Arab Technical Training app on Google Play">▶ حمّل تطبيق العربية التقنية للتدريب من Google Play</a>
+          </article>
+          <article class="service-card reveal">
+            <span class="icon-box">✦</span>
+            <h3 data-ar="الاستشارات التدريبية" data-en="Training consulting">الاستشارات التدريبية</h3>
+            <p data-ar="نحلل الفجوة بين المهارات الموجودة والمطلوبة، ونضع خطة تدريب عملية وقابلة للتنفيذ." data-en="We analyse the gap between current and required skills and set a practical, executable training plan.">نحلل الفجوة بين المهارات الموجودة والمطلوبة، ونضع خطة تدريب عملية وقابلة للتنفيذ.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="icon-box">∞</span>
+            <h3 data-ar="تطوير المناهج والورش" data-en="Curriculum &amp; workshops">تطوير المناهج والورش</h3>
+            <p data-ar="تصميم محتوى وورش عمل مخصصة لبيئة عملك، مع مواد وتمارين قابلة للتطبيق مباشرة." data-en="Custom content and workshops for your environment, with materials and exercises you can apply immediately.">تصميم محتوى وورش عمل مخصصة لبيئة عملك، مع مواد وتمارين قابلة للتطبيق مباشرة.</p>
+          </article>
+          <article class="service-card service-card-wide reveal">
+            <span class="icon-box">✚</span>
+            <h3 data-ar="الكورسات" data-en="Courses">الكورسات</h3>
+            <p data-ar="كورسات قصيرة ومكثفة في اللغات والمهارات المهنية والتقنية، تناسب المتدربين وفرق العمل." data-en="Short, focused courses in languages and professional and technical skills, for individuals and teams.">كورسات قصيرة ومكثفة في اللغات والمهارات المهنية والتقنية، تناسب المتدربين وفرق العمل.</p>
+            <ul class="service-tags">
+              <li data-ar="اللغة الإنجليزية" data-en="English language">اللغة الإنجليزية</li>
+              <li data-ar="اللغة الألمانية" data-en="German language">اللغة الألمانية</li>
+              <li data-ar="اللغة الإيطالية" data-en="Italian language">اللغة الإيطالية</li>
+              <li data-ar="الإسعافات الأولية" data-en="First aid">الإسعافات الأولية</li>
+              <li data-ar="ICDL" data-en="ICDL">ICDL</li>
+              <li data-ar="البرمجة" data-en="Programming">البرمجة</li>
+              <li data-ar="الشبكات" data-en="Networking">الشبكات</li>
+              <li data-ar="التحاليل الطبية" data-en="Medical analysis">التحاليل الطبية</li>
+              <li data-ar="التنمية البشرية" data-en="Human development">التنمية البشرية</li>
+            </ul>
+          </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Quality assurance photos ===== -->
+    <section class="section section-alt" id="quality-assurance">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-ar="ضمان الجودة" data-en="Quality assurance">ضمان الجودة</span>
+          <h2 data-ar="صور ضمان الجودة" data-en="Quality assurance photos">صور ضمان الجودة</h2>
+          <p data-ar="صور من أنشطة ضمان الجودة في مركز العربية التقنية للتدريب. اضغط على أي صورة لعرضها بحجمها الكامل." data-en="Photos from quality assurance activities at Arab Technical Training Centre. Click any photo to view it full size.">صور من أنشطة ضمان الجودة في مركز العربية التقنية للتدريب. اضغط على أي صورة لعرضها بحجمها الكامل.</p>
+        </div>
+        <p class="quality-statement reveal" data-ar="انطلاقاً من رؤية الدولة المصرية 2030 يهدف مركز العربية التقنية للتدريب إلى غرس ثقافة الجودة لدى جميع المعنيين وتطبيق معايير الجودة المحلية والدولية على كافة مكونات منظومة التدريب والتأهيل لسوق العمل داخل مصر وخارجها مع اتباع إجراءات مستدامة للتحسين المستمر وتقديم خدمات ذات جودة عالية استناداً إلى معايير الاعتماد والجودة." data-en="Building on Egypt's Vision 2030, Arab Technical Training Centre aims to instil a culture of quality among all stakeholders and apply local and international quality standards across every component of the training and labour-market qualification system inside and outside Egypt, following sustainable procedures for continuous improvement and delivering high-quality services based on accreditation and quality standards.">انطلاقاً من رؤية الدولة المصرية 2030 يهدف مركز العربية التقنية للتدريب إلى غرس ثقافة الجودة لدى جميع المعنيين وتطبيق معايير الجودة المحلية والدولية على كافة مكونات منظومة التدريب والتأهيل لسوق العمل داخل مصر وخارجها مع اتباع إجراءات مستدامة للتحسين المستمر وتقديم خدمات ذات جودة عالية استناداً إلى معايير الاعتماد والجودة.</p>
+        <div class="photo-grid reveal">
+          <a href="assets/quality-1.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/quality-1.jpeg" loading="lazy" data-alt-ar="صورة من أنشطة ضمان الجودة" data-alt-en="Quality assurance activity photo" alt="صورة من أنشطة ضمان الجودة" /></a>
+          <a href="assets/quality-3.jpeg" target="_blank" rel="noopener noreferrer"><img src="assets/quality-3.jpeg" loading="lazy" data-alt-ar="صورة من أنشطة ضمان الجودة" data-alt-en="Quality assurance activity photo" alt="صورة من أنشطة ضمان الجودة" /></a>
+        </div>
+        <p class="photo-back"><a class="text-link" href="#top" data-ar="← الرجوع لأعلى الصفحة" data-en="← Back to top">← الرجوع لأعلى الصفحة</a></p>
+      </div>
+    </section>
+
+    <!-- ===== Health services photos ===== -->
+    <section class="section" id="health-services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-ar="التدريب المهني" data-en="Vocational training">التدريب المهني</span>
+          <h2 data-ar="صور تدريب الخدمات الصحية" data-en="Health services training photos">صور تدريب الخدمات الصحية</h2>
+          <p data-ar="صور من برنامج الخدمات الصحية في مركز العربية التقنية للتدريب. اضغط على أي صورة لعرضها بحجمها الكامل." data-en="Photos from the health services programme at Arab Technical Training Centre. Click any photo to view it full size.">صور من برنامج الخدمات الصحية في مركز العربية التقنية للتدريب. اضغط على أي صورة لعرضها بحجمها الكامل.</p>
+        </div>
+        <div class="photo-grid reveal">
+          <a href="assets/health-1.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/health-1.jpg" loading="lazy" data-alt-ar="صورة من تدريب الخدمات الصحية" data-alt-en="Health services training photo" alt="صورة من تدريب الخدمات الصحية" /></a>
+          <a href="assets/health-2.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/health-2.jpg" loading="lazy" data-alt-ar="صورة من تدريب الخدمات الصحية" data-alt-en="Health services training photo" alt="صورة من تدريب الخدمات الصحية" /></a>
+          <a href="assets/health-3.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/health-3.jpg" loading="lazy" data-alt-ar="صورة من تدريب الخدمات الصحية" data-alt-en="Health services training photo" alt="صورة من تدريب الخدمات الصحية" /></a>
+          <a href="assets/health-4.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/health-4.jpg" loading="lazy" data-alt-ar="صورة من تدريب الخدمات الصحية" data-alt-en="Health services training photo" alt="صورة من تدريب الخدمات الصحية" /></a>
+          <a href="assets/health-5.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/health-5.jpg" loading="lazy" data-alt-ar="صورة من تدريب الخدمات الصحية" data-alt-en="Health services training photo" alt="صورة من تدريب الخدمات الصحية" /></a>
+          <a href="assets/health-6.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/health-6.jpg" loading="lazy" data-alt-ar="صورة من تدريب الخدمات الصحية" data-alt-en="Health services training photo" alt="صورة من تدريب الخدمات الصحية" /></a>
+        </div>
+        <p class="photo-back"><a class="text-link" href="#services" data-ar="← الرجوع لبرامجنا" data-en="← Back to our programs">← الرجوع لبرامجنا</a></p>
+      </div>
+    </section>
+
+    <!-- ===== Surveying & construction photos ===== -->
+    <section class="section section-alt" id="survey-construction">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-ar="التدريب المهني" data-en="Vocational training">التدريب المهني</span>
+          <h2 data-ar="صور تدريب المساحة والانشاءات" data-en="Surveying &amp; construction training photos">صور تدريب المساحة والانشاءات</h2>
+          <p data-ar="صور من برنامج المساحة والانشاءات في مركز العربية التقنية للتدريب. اضغط على أي صورة لعرضها بحجمها الكامل." data-en="Photos from the surveying and construction programme at Arab Technical Training Centre. Click any photo to view it full size.">صور من برنامج المساحة والانشاءات في مركز العربية التقنية للتدريب. اضغط على أي صورة لعرضها بحجمها الكامل.</p>
+        </div>
+        <div class="photo-grid reveal">
+          <a href="assets/survey-1.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/survey-1.jpg" loading="lazy" data-alt-ar="صورة من تدريب المساحة والانشاءات" data-alt-en="Surveying and construction training photo" alt="صورة من تدريب المساحة والانشاءات" /></a>
+          <a href="assets/survey-2.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/survey-2.jpg" loading="lazy" data-alt-ar="صورة من تدريب المساحة والانشاءات" data-alt-en="Surveying and construction training photo" alt="صورة من تدريب المساحة والانشاءات" /></a>
+          <a href="assets/survey-3.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/survey-3.jpg" loading="lazy" data-alt-ar="صورة من تدريب المساحة والانشاءات" data-alt-en="Surveying and construction training photo" alt="صورة من تدريب المساحة والانشاءات" /></a>
+          <a href="assets/survey-4.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/survey-4.jpg" loading="lazy" data-alt-ar="صورة من تدريب المساحة والانشاءات" data-alt-en="Surveying and construction training photo" alt="صورة من تدريب المساحة والانشاءات" /></a>
+          <a href="assets/survey-5.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/survey-5.jpg" loading="lazy" data-alt-ar="صورة من تدريب المساحة والانشاءات" data-alt-en="Surveying and construction training photo" alt="صورة من تدريب المساحة والانشاءات" /></a>
+          <a href="assets/survey-6.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/survey-6.jpg" loading="lazy" data-alt-ar="صورة من تدريب المساحة والانشاءات" data-alt-en="Surveying and construction training photo" alt="صورة من تدريب المساحة والانشاءات" /></a>
+        </div>
+        <p class="photo-back"><a class="text-link" href="#services" data-ar="← الرجوع لبرامجنا" data-en="← Back to our programs">← الرجوع لبرامجنا</a></p>
+      </div>
+    </section>
+
+    <!-- ===== IT photos ===== -->
+    <section class="section" id="information-technology">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-ar="التدريب المهني" data-en="Vocational training">التدريب المهني</span>
+          <h2 data-ar="صور تدريب تكنولوجيا المعلومات" data-en="Information technology training photos">صور تدريب تكنولوجيا المعلومات</h2>
+          <p data-ar="صور من برنامج تكنولوجيا المعلومات في مركز العربية التقنية للتدريب. اضغط على أي صورة لعرضها بحجمها الكامل." data-en="Photos from the information technology programme at Arab Technical Training Centre. Click any photo to view it full size.">صور من برنامج تكنولوجيا المعلومات في مركز العربية التقنية للتدريب. اضغط على أي صورة لعرضها بحجمها الكامل.</p>
+        </div>
+        <div class="photo-grid reveal">
+          <a href="assets/it-1.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/it-1.jpg" loading="lazy" data-alt-ar="صورة من تدريب تكنولوجيا المعلومات" data-alt-en="Information technology training photo" alt="صورة من تدريب تكنولوجيا المعلومات" /></a>
+          <a href="assets/it-2.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/it-2.jpg" loading="lazy" data-alt-ar="صورة من تدريب تكنولوجيا المعلومات" data-alt-en="Information technology training photo" alt="صورة من تدريب تكنولوجيا المعلومات" /></a>
+          <a href="assets/it-3.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/it-3.jpg" loading="lazy" data-alt-ar="صورة من تدريب تكنولوجيا المعلومات" data-alt-en="Information technology training photo" alt="صورة من تدريب تكنولوجيا المعلومات" /></a>
+          <a href="assets/it-4.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/it-4.jpg" loading="lazy" data-alt-ar="صورة من تدريب تكنولوجيا المعلومات" data-alt-en="Information technology training photo" alt="صورة من تدريب تكنولوجيا المعلومات" /></a>
+        </div>
+        <p class="photo-back"><a class="text-link" href="#services" data-ar="← الرجوع لبرامجنا" data-en="← Back to our programs">← الرجوع لبرامجنا</a></p>
+      </div>
+    </section>
+
+    <!-- ===== Licences & Accreditations ===== -->
+    <section class="section section-alt" id="licenses">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-ar="التراخيص والاعتمادات" data-en="Licences &amp; accreditations">التراخيص والاعتمادات</span>
+          <h2 data-ar="تراخيص واعتمادات مركز التدريب" data-en="Training centre licences &amp; accreditations">تراخيص واعتمادات مركز التدريب</h2>
+          <p data-ar="البيانات الرسمية لمركز العربية التقنية للتدريب." data-en="The official details of Arab Technical Training Centre.">البيانات الرسمية لمركز العربية التقنية للتدريب.</p>
+        </div>
+        <div class="cards-grid license-grid">
+          <article class="service-card reveal">
+            <span class="icon-box">✓</span>
+            <h3 data-ar="ترخيص وزارة العمل" data-en="Ministry of Labour licence">ترخيص وزارة العمل</h3>
+            <p data-ar="المرخصة من وزارة العمل برقم 22 لسنة 2024." data-en="Licensed by the Ministry of Labour, licence no. 22 of 2024.">المرخصة من وزارة العمل برقم 22 لسنة 2024.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="icon-box">▣</span>
+            <h3 data-ar="السجل التجاري" data-en="Commercial registration">السجل التجاري</h3>
+            <p data-ar="سجل تجاري رقم 1835 للشركة." data-en="Commercial registration no. 1835 for the company.">سجل تجاري رقم 1835 للشركة.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="icon-box">◇</span>
+            <h3 data-ar="البطاقة الضريبية" data-en="Tax card">البطاقة الضريبية</h3>
+            <p data-ar="بطاقة ضريبية رقم 760/833/141." data-en="Tax card no. 760/833/141.">بطاقة ضريبية رقم 760/833/141.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="icon-box">◈</span>
+            <h3 data-ar="ترخيص وزارة الاتصالات وتكنولوجيا المعلومات" data-en="Ministry of Communications &amp; IT licence">ترخيص وزارة الاتصالات وتكنولوجيا المعلومات</h3>
+            <p data-ar="ترخيص وزارة الاتصالات وتكنولوجيا المعلومات برقم 1599." data-en="Licensed by the Ministry of Communications and Information Technology, licence no. 1599.">ترخيص وزارة الاتصالات وتكنولوجيا المعلومات برقم 1599.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="icon-box">✦</span>
+            <h3 data-ar="اعتماد المعهد القومي للجودة" data-en="National Institute for Quality accreditation">اعتماد المعهد القومي للجودة</h3>
+            <p data-ar="معتمد من المعهد القومي للجودة برقم T-B3-347/254." data-en="Accredited by the National Institute for Quality, accreditation no. T-B3-347/254.">معتمد من المعهد القومي للجودة برقم T-B3-347/254.</p>
+          </article>
+        </div>
+        <p class="form-note license-note"><span data-ar="تقدر تشوف التراخيص والاعتمادات على" data-en="You can view the licences and accreditations on">تقدر تشوف التراخيص والاعتمادات على</span>
+          <a href="https://www.facebook.com/profile.php?id=100064159231800" target="_blank" rel="noopener noreferrer" data-ar="صفحة المركز الرسمية على فيسبوك" data-en="the centre's official Facebook page">صفحة المركز الرسمية على فيسبوك</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Process ===== -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-ar="كيف نعمل" data-en="How we work">كيف نعمل</span>
+          <h2 data-ar="أربع خطوات.. من الاحتياج إلى الإتقان." data-en="Four steps.. from need to mastery.">أربع خطوات.. من الاحتياج إلى الإتقان.</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step reveal"><span class="step-num">01</span><h3 data-ar="تحليل الاحتياج" data-en="Needs analysis">تحليل الاحتياج</h3><p data-ar="نفهم أهدافك ونقيس المهارات الحالية لفريقك." data-en="We understand your goals and assess your team's current skills.">نفهم أهدافك ونقيس المهارات الحالية لفريقك.</p></div>
+          <div class="step reveal"><span class="step-num">02</span><h3 data-ar="تصميم البرنامج" data-en="Programme design">تصميم البرنامج</h3><p data-ar="نبني المحتوى والتمارين والجدول الزمني المناسب لكم." data-en="We build the content, exercises and timeline that fit you.">نبني المحتوى والتمارين والجدول الزمني المناسب لكم.</p></div>
+          <div class="step reveal"><span class="step-num">03</span><h3 data-ar="التنفيذ والتدريب" data-en="Delivery &amp; training">التنفيذ والتدريب</h3><p data-ar="جلسات عملية تفاعلية مع تطبيق مباشر على مهام العمل." data-en="Interactive, practical sessions applied directly to real work tasks.">جلسات عملية تفاعلية مع تطبيق مباشر على مهام العمل.</p></div>
+          <div class="step reveal"><span class="step-num">04</span><h3 data-ar="التقييم والمتابعة" data-en="Review &amp; follow-up">التقييم والمتابعة</h3><p data-ar="نقيس أثر التدريب ونقترح خطوات تطوير تالية." data-en="We measure the impact and suggest the next development steps.">نقيس أثر التدريب ونقترح خطوات تطوير تالية.</p></div>
+        </div>
+
+        <div class="stats-bar legal-bar reveal">
+          <div><strong>1835</strong><span data-ar="السجل التجاري" data-en="Commercial registration">السجل التجاري</span></div>
+          <div><strong class="legal-id">760/833/141</strong><span data-ar="البطاقة الضريبية" data-en="Tax card">البطاقة الضريبية</span></div>
+          <div><strong>LLC</strong><span data-ar="شركة ذات مسؤولية محدودة" data-en="Limited liability company">شركة ذات مسؤولية محدودة</span></div>
+          <div><strong data-ar="3 مجالات" data-en="3 fields">3 مجالات</strong><span data-ar="تدريب · تعليم · استشارات" data-en="Training · Education · Consulting">تدريب · تعليم · استشارات</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Why us ===== -->
+    <section class="section section-alt" id="why">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-ar="لماذا نحن" data-en="Why us">لماذا نحن</span>
+          <h2 data-ar="اختيار عملي لفريق يريد أن يتطور." data-en="A practical choice for a team that wants to grow.">اختيار عملي لفريق يريد أن يتطور.</h2>
+        </div>
+        <div class="testimonials-grid">
+          <figure class="testimonial reveal">
+            <span class="icon-box">◈</span>
+            <h3 data-ar="نبدأ من احتياجك" data-en="We start from your need">نبدأ من احتياجك</h3>
+            <blockquote data-ar="لا نفرض برنامجاً جاهزاً؛ نحلل المهارات والمهام أولاً، ثم نصمم ما يناسب فريقك فعلياً." data-en="We don't impose a ready-made programme; we analyse skills and tasks first, then design what actually fits your team.">لا نفرض برنامجاً جاهزاً؛ نحلل المهارات والمهام أولاً، ثم نصمم ما يناسب فريقك فعلياً.</blockquote>
+          </figure>
+          <figure class="testimonial reveal">
+            <span class="icon-box">✦</span>
+            <h3 data-ar="تعلّم بالتطبيق" data-en="Learning by doing">تعلّم بالتطبيق</h3>
+            <blockquote data-ar="الجلسات عملية وتعتمد على أمثلة وتمارين من واقع العمل، عشان ينتقل الأثر مباشرة إلى الأداء اليومي." data-en="Sessions are hands-on and built around real-work examples, so the impact carries straight into daily performance.">الجلسات عملية وتعتمد على أمثلة وتمارين من واقع العمل، عشان ينتقل الأثر مباشرة إلى الأداء اليومي.</blockquote>
+          </figure>
+          <figure class="testimonial reveal">
+            <span class="icon-box">✓</span>
+            <h3 data-ar="جهة رسمية واضحة" data-en="A clear, official entity">جهة رسمية واضحة</h3>
+            <blockquote data-ar="شركة ذات مسؤولية محدودة بسجل تجاري 1835 وبطاقة ضريبية 760/833/141، مع تعامل مهني واضح من أول تواصل." data-en="A limited liability company with commercial registration 1835 and tax card 760/833/141, with clear professional dealing from the first contact.">شركة ذات مسؤولية محدودة بسجل تجاري 1835 وبطاقة ضريبية 760/833/141، مع تعامل مهني واضح من أول تواصل.</blockquote>
+          </figure>
+        </div>
+
+        <div class="social-cta reveal">
+          <span data-ar="تابع أخبارنا وبرامجنا الجديدة" data-en="Follow our news and new programs">تابع أخبارنا وبرامجنا الجديدة</span>
+          <!-- ضع رابط صفحة الفيسبوك هنا / Put the Facebook page URL here -->
+          <a href="https://www.facebook.com/profile.php?id=100064159231800" id="facebook-link" target="_blank" rel="noopener noreferrer" data-ar="صفحتنا على فيسبوك ↗" data-en="Our Facebook page ↗">صفحتنا على فيسبوك ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Labour market & graduation highlights ===== -->
+    <section class="section" id="highlights">
+      <div class="container">
+        <div class="extras-grid">
+          <a class="extra-card reveal" href="#labour-market-examples">
+            <span class="extra-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4h6a2 2 0 0 1 2 2v2h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h3V6a2 2 0 0 1 2-2Zm0 4h6V6H9v2Z"/></svg></span>
+            <span data-ar="نماذج من سوق العمل" data-en="Examples from the labour market">نماذج من سوق العمل</span>
+          </a>
+          <a class="extra-card reveal" href="#graduation-ceremonies">
+            <span class="extra-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 1 8l11 5 9-4.1V15h2V8L12 3Zm-6 9.2V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.8l-6 2.7-6-2.7Z"/></svg></span>
+            <span data-ar="حفلات تخرج الدفعات" data-en="Cohort graduation ceremonies">حفلات تخرج الدفعات</span>
+          </a>
+          <a class="extra-card reveal" href="#certificate-documentation">
+            <span class="extra-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6l-8-4Zm-1.2 13-3-3 1.4-1.4 1.6 1.6 4.4-4.4 1.4 1.4-5.8 5.8Z"/></svg></span>
+            <span data-ar="توثيق استلام الشهادات" data-en="Certificate receipt documentation">توثيق استلام الشهادات</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Labour market examples photos ===== -->
+    <section class="section section-alt" id="labour-market-examples">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-ar="نماذج من سوق العمل" data-en="Examples from the labour market">نماذج من سوق العمل</span>
+          <h2 data-ar="نماذج من سوق العمل" data-en="Examples from the labour market">نماذج من سوق العمل</h2>
+          <p data-ar="نماذج من تدريب مركز العربية التقنية للتدريب وسوق العمل. اضغط على أي صورة لعرضها بحجمها الكامل." data-en="Examples from Arab Technical Training Centre and the labour market. Click any photo to view it full size.">نماذج من تدريب مركز العربية التقنية للتدريب وسوق العمل. اضغط على أي صورة لعرضها بحجمها الكامل.</p>
+        </div>
+        <div class="photo-grid reveal">
+          <a href="assets/market-1.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/market-1.jpg" loading="lazy" data-alt-ar="نموذج من سوق العمل" data-alt-en="Example from the labour market" alt="نموذج من سوق العمل" /></a>
+          <a href="assets/market-2.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/market-2.jpg" loading="lazy" data-alt-ar="نموذج من سوق العمل" data-alt-en="Example from the labour market" alt="نموذج من سوق العمل" /></a>
+          <a href="assets/market-3.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/market-3.jpg" loading="lazy" data-alt-ar="نموذج من سوق العمل" data-alt-en="Example from the labour market" alt="نموذج من سوق العمل" /></a>
+          <a href="assets/market-4.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/market-4.jpg" loading="lazy" data-alt-ar="نموذج من سوق العمل" data-alt-en="Example from the labour market" alt="نموذج من سوق العمل" /></a>
+          <a href="assets/market-5.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/market-5.jpg" loading="lazy" data-alt-ar="نموذج من سوق العمل" data-alt-en="Example from the labour market" alt="نموذج من سوق العمل" /></a>
+          <a href="assets/market-6.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/market-6.jpg" loading="lazy" data-alt-ar="نموذج من سوق العمل" data-alt-en="Example from the labour market" alt="نموذج من سوق العمل" /></a>
+        </div>
+        <p class="photo-back"><a class="text-link" href="#highlights" data-ar="← الرجوع للأيقونات" data-en="← Back to highlights">← الرجوع للأيقونات</a></p>
+      </div>
+    </section>
+
+    <!-- ===== Graduation ceremonies photos ===== -->
+    <section class="section" id="graduation-ceremonies">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-ar="حفلات تخرج الدفعات" data-en="Cohort graduation ceremonies">حفلات تخرج الدفعات</span>
+          <h2 data-ar="حفلات تخرج الدفعات" data-en="Cohort graduation ceremonies">حفلات تخرج الدفعات</h2>
+          <p data-ar="صور من حفلات تخرج دفعات مركز العربية التقنية للتدريب. اضغط على أي صورة لعرضها بحجمها الكامل." data-en="Photos from graduation ceremonies of Arab Technical Training Centre cohorts. Click any photo to view it full size.">صور من حفلات تخرج دفعات مركز العربية التقنية للتدريب. اضغط على أي صورة لعرضها بحجمها الكامل.</p>
+        </div>
+        <div class="photo-grid reveal">
+          <a href="assets/graduation-1.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/graduation-1.jpg" loading="lazy" data-alt-ar="صورة من حفل تخرج إحدى الدفعات" data-alt-en="Cohort graduation ceremony photo" alt="صورة من حفل تخرج إحدى الدفعات" /></a>
+          <a href="assets/graduation-2.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/graduation-2.jpg" loading="lazy" data-alt-ar="صورة من حفل تخرج إحدى الدفعات" data-alt-en="Cohort graduation ceremony photo" alt="صورة من حفل تخرج إحدى الدفعات" /></a>
+          <a href="assets/graduation-3.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/graduation-3.jpg" loading="lazy" data-alt-ar="صورة من حفل تخرج إحدى الدفعات" data-alt-en="Cohort graduation ceremony photo" alt="صورة من حفل تخرج إحدى الدفعات" /></a>
+          <a href="assets/graduation-4.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/graduation-4.jpg" loading="lazy" data-alt-ar="صورة من حفل تخرج إحدى الدفعات" data-alt-en="Cohort graduation ceremony photo" alt="صورة من حفل تخرج إحدى الدفعات" /></a>
+          <a href="assets/graduation-5.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/graduation-5.jpg" loading="lazy" data-alt-ar="صورة من حفل تخرج إحدى الدفعات" data-alt-en="Cohort graduation ceremony photo" alt="صورة من حفل تخرج إحدى الدفعات" /></a>
+          <a href="assets/graduation-6.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/graduation-6.jpg" loading="lazy" data-alt-ar="صورة من حفل تخرج إحدى الدفعات" data-alt-en="Cohort graduation ceremony photo" alt="صورة من حفل تخرج إحدى الدفعات" /></a>
+        </div>
+        <p class="photo-back"><a class="text-link" href="#highlights" data-ar="← الرجوع للأيقونات" data-en="← Back to highlights">← الرجوع للأيقونات</a></p>
+      </div>
+    </section>
+
+    <!-- ===== Certificate receipt documentation photos ===== -->
+    <section class="section section-alt" id="certificate-documentation">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-ar="توثيق استلام الشهادات" data-en="Certificate receipt documentation">توثيق استلام الشهادات</span>
+          <h2 data-ar="توثيق استلام الشهادات" data-en="Certificate receipt documentation">توثيق استلام الشهادات</h2>
+          <p data-ar="صور من توثيق استلام الشهادات لدفعات مركز العربية التقنية للتدريب. اضغط على أي صورة لعرضها بحجمها الكامل." data-en="Photos documenting certificate receipt for Arab Technical Training Centre cohorts. Click any photo to view it full size.">صور من توثيق استلام الشهادات لدفعات مركز العربية التقنية للتدريب. اضغط على أي صورة لعرضها بحجمها الكامل.</p>
+        </div>
+        <div class="photo-grid reveal">
+          <a href="assets/certificates-1.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/certificates-1.jpg" loading="lazy" data-alt-ar="صورة من توثيق استلام الشهادات" data-alt-en="Certificate receipt documentation photo" alt="صورة من توثيق استلام الشهادات" /></a>
+          <a href="assets/certificates-2.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/certificates-2.jpg" loading="lazy" data-alt-ar="صورة من توثيق استلام الشهادات" data-alt-en="Certificate receipt documentation photo" alt="صورة من توثيق استلام الشهادات" /></a>
+          <a href="assets/certificates-3.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/certificates-3.jpg" loading="lazy" data-alt-ar="صورة من توثيق استلام الشهادات" data-alt-en="Certificate receipt documentation photo" alt="صورة من توثيق استلام الشهادات" /></a>
+          <a href="assets/certificates-4.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/certificates-4.jpg" loading="lazy" data-alt-ar="صورة من توثيق استلام الشهادات" data-alt-en="Certificate receipt documentation photo" alt="صورة من توثيق استلام الشهادات" /></a>
+          <a href="assets/certificates-5.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/certificates-5.jpg" loading="lazy" data-alt-ar="صورة من توثيق استلام الشهادات" data-alt-en="Certificate receipt documentation photo" alt="صورة من توثيق استلام الشهادات" /></a>
+          <a href="assets/certificates-6.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/certificates-6.jpg" loading="lazy" data-alt-ar="صورة من توثيق استلام الشهادات" data-alt-en="Certificate receipt documentation photo" alt="صورة من توثيق استلام الشهادات" /></a>
+        </div>
+        <p class="photo-back"><a class="text-link" href="#highlights" data-ar="← الرجوع للأيقونات" data-en="← Back to highlights">← الرجوع للأيقونات</a></p>
+      </div>
+    </section>
+
+    <!-- ===== Registration ===== -->
+    <section class="section section-alt" id="register">
+      <div class="container register-grid">
+        <div class="register-copy reveal">
+          <span class="section-tag" data-ar="تسجيل المتدربين" data-en="Trainee registration">تسجيل المتدربين</span>
+          <h2 data-ar="سجّل بياناتك وابدأ رحلتك التدريبية." data-en="Register your details and start your training journey.">سجّل بياناتك وابدأ رحلتك التدريبية.</h2>
+          <p data-ar="املأ البيانات المطلوبة، وهتفتح رسالة جاهزة على Gmail موجّهة لقسم التدريب على arabacademy723@gmail.com." data-en="Fill in the required details and a pre-filled Gmail message will open for the training team at arabacademy723@gmail.com.">املأ البيانات المطلوبة، وهتفتح رسالة جاهزة على Gmail موجّهة لقسم التدريب على arabacademy723@gmail.com.</p>
+          <ul class="check-list">
+            <li data-ar="بياناتك بتوصل كاملة ومرتبة في رسالة واحدة" data-en="Your details arrive complete and organised in one message">بياناتك بتوصل كاملة ومرتبة في رسالة واحدة</li>
+            <li data-ar="تقدر تختار التدريب اللي عايز تتقدم له" data-en="You can choose the training you want to apply for">تقدر تختار التدريب اللي عايز تتقدم له</li>
+            <li data-ar="الرسالة بتتفتح على جي ميلك مباشرة" data-en="The message opens directly in your Gmail">الرسالة بتتفتح على جي ميلك مباشرة</li>
+          </ul>
+          <p class="form-note" data-ar="بعد ما الرسالة تنفتح، اضغط «إرسال» داخل Gmail عشان توصل بياناتك." data-en="Once the message opens, press “Send” in Gmail so your details are delivered.">بعد ما الرسالة تنفتح، اضغط «إرسال» داخل Gmail عشان توصل بياناتك.</p>
+        </div>
+
+        <form class="contact-form register-form reveal" id="register-form" novalidate>
+          <label>
+            <span data-ar="الاسم (رباعي كما في بطاقتك)" data-en="Full name (as on your ID)">الاسم (رباعي كما في بطاقتك)</span>
+            <input type="text" name="fullname" id="reg-name" required autocomplete="name" data-placeholder-ar="مثال: أحمد حسن محمد علي" data-placeholder-en="e.g. Ahmed Hassan Mohamed Ali" placeholder="مثال: أحمد حسن محمد علي" />
+          </label>
+
+          <div class="form-row">
+            <label>
+              <span data-ar="رقم الهاتف" data-en="Phone number">رقم الهاتف</span>
+              <input type="tel" name="phone" id="reg-phone" required inputmode="tel" dir="ltr" data-placeholder-ar="01xxxxxxxxx" data-placeholder-en="01xxxxxxxxx" placeholder="01xxxxxxxxx" />
+            </label>
+            <label>
+              <span data-ar="رقم الواتساب" data-en="WhatsApp number">رقم الواتساب</span>
+              <input type="tel" name="whatsapp" id="reg-whatsapp" required inputmode="tel" dir="ltr" data-placeholder-ar="01xxxxxxxxx" data-placeholder-en="01xxxxxxxxx" placeholder="01xxxxxxxxx" />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              <span data-ar="المؤهل الدراسي" data-en="Educational qualification">المؤهل الدراسي</span>
+              <select name="qualification" id="reg-qualification" required>
+                <option value="" disabled selected data-ar="اختر المؤهل" data-en="Select qualification">اختر المؤهل</option>
+                <option value="ثانوية عامة" data-ar="ثانوية عامة" data-en="High school">ثانوية عامة</option>
+                <option value="دبلوم" data-ar="دبلوم" data-en="Diploma">دبلوم</option>
+                <option value="بكالوريوس" data-ar="بكالوريوس" data-en="Bachelor's degree">بكالوريوس</option>
+                <option value="ماجستير" data-ar="ماجستير" data-en="Master's degree">ماجستير</option>
+                <option value="دكتوراه" data-ar="دكتوراه" data-en="PhD">دكتوراه</option>
+                <option value="أخرى" data-ar="أخرى" data-en="Other">أخرى</option>
+              </select>
+            </label>
+            <label>
+              <span data-ar="نوع الطلب (تعليم أم تدريب)" data-en="Request type (education or training)">نوع الطلب (تعليم أم تدريب)</span>
+              <select name="training" id="reg-training" required>
+                <option value="" disabled selected data-ar="اختر نوع الطلب" data-en="Select request type">اختر نوع الطلب</option>
+                <option value="التدريب المهني" data-ar="التدريب المهني" data-en="Vocational training">التدريب المهني</option>
+                <option value="التدريب الحرفي" data-ar="التدريب الحرفي" data-en="Craft training">التدريب الحرفي</option>
+                <option value="التدريب التقني" data-ar="التدريب التقني" data-en="Technical training">التدريب التقني</option>
+                <option value="منصة التعلم الإلكتروني" data-ar="منصة التعلم الإلكتروني" data-en="E-learning platform">منصة التعلم الإلكتروني</option>
+                <option value="الاستشارات التدريبية" data-ar="الاستشارات التدريبية" data-en="Training consulting">الاستشارات التدريبية</option>
+                <option value="تطوير المناهج والورش" data-ar="تطوير المناهج والورش" data-en="Curriculum &amp; workshops">تطوير المناهج والورش</option>
+                <option value="الكورسات" data-ar="الكورسات" data-en="Courses">الكورسات</option>
+                <option value="مدرسة العربية التقنية الثانوية للتكنولوجيا التطبيقية - الذكاء الاصطناعي" data-ar="المدرسة - الذكاء الاصطناعي" data-en="School - Artificial intelligence">المدرسة - الذكاء الاصطناعي</option>
+                <option value="مدرسة العربية التقنية الثانوية للتكنولوجيا التطبيقية - مقدم الرعاية الصحية" data-ar="المدرسة - مقدم الرعاية الصحية" data-en="School - Healthcare provider">المدرسة - مقدم الرعاية الصحية</option>
+              </select>
+            </label>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit" data-ar="تسجيل وإرسال عبر Gmail" data-en="Register &amp; send via Gmail">تسجيل وإرسال عبر Gmail</button>
+          <p class="form-status" id="register-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <span class="section-tag" data-ar="تواصل معنا" data-en="Get in touch">تواصل معنا</span>
+          <h2 data-ar="خلينا نبدأ بمكالمة بسيطة." data-en="Let's start with a simple conversation.">خلينا نبدأ بمكالمة بسيطة.</h2>
+          <p data-ar="احكِ لنا عن مهارات فريقك والتحدي الحالي، وهنرد عليك خلال يوم عمل واحد باقتراح أولي مجاني." data-en="Tell us about your team's skills and your current challenge, and we'll reply within one business day with a free initial suggestion.">احكِ لنا عن مهارات فريقك والتحدي الحالي، وهنرد عليك خلال يوم عمل واحد باقتراح أولي مجاني.</p>
+          <ul class="contact-list">
+            <li><span aria-hidden="true">✉</span><a href="mailto:arabacademy723@gmail.com">arabacademy723@gmail.com</a></li>
+            <li><span aria-hidden="true">☎</span><a href="tel:+201063147980">01063147980</a></li>
+            <li><span aria-hidden="true">☎</span><a href="tel:+201040501935">01040501935</a></li>
+            <li><span aria-hidden="true">w</span><a href="https://wa.me/201063147980" target="_blank" rel="noopener noreferrer" data-ar="01063147980 (واتساب)" data-en="01063147980 (WhatsApp)">01063147980 (واتساب)</a></li>
+            <li><span aria-hidden="true">⌖</span><span data-ar="سمالوط، محافظة المنيا، مصر" data-en="Samalut, Minya Governorate, Egypt">سمالوط، محافظة المنيا، مصر</span></li>
+            <li><span aria-hidden="true">f</span><a href="https://www.facebook.com/profile.php?id=100064159231800" target="_blank" rel="noopener noreferrer" data-ar="صفحتنا على فيسبوك" data-en="Our Facebook page">صفحتنا على فيسبوك</a></li>
+            <li><span aria-hidden="true">◎</span><a href="https://www.instagram.com/Arab_academy2019" target="_blank" rel="noopener noreferrer" data-ar="إنستغرام" data-en="Instagram">إنستغرام</a></li>
+            <li><span aria-hidden="true">♪</span><a href="https://www.tiktok.com/@arabacademy2019" target="_blank" rel="noopener noreferrer" data-ar="تيك توك" data-en="TikTok">تيك توك</a></li>
+          </ul>
+          <p class="service-area" data-ar="نخدم بني مزار وسمالوط وماطاي والمنيا وما حولها." data-en="We serve Bani Mazar, Samalut, Matay, Minya and nearby areas.">نخدم بني مزار وسمالوط وماطاي والمنيا وما حولها.</p>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-row">
+            <label>
+              <span data-ar="الاسم" data-en="Name">الاسم</span>
+              <input type="text" name="name" id="field-name" required autocomplete="name" />
+            </label>
+            <label>
+              <span data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</span>
+              <input type="email" name="email" id="field-email" required autocomplete="email" dir="ltr" />
+            </label>
+          </div>
+          <label>
+            <span data-ar="عنوان الطلب" data-en="Request subject">عنوان الطلب</span>
+            <input type="text" name="subject" id="field-subject" required />
+          </label>
+          <label>
+            <span data-ar="كيف نقدر نساعدك؟" data-en="How can we help?">كيف نقدر نساعدك؟</span>
+            <textarea name="message" id="field-message" rows="5" required></textarea>
+          </label>
+          <button class="btn btn-primary btn-block" type="submit" data-ar="أرسل الطلب" data-en="Send request">أرسل الطلب</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand" href="#top">
+          <img class="brand-logo" src="assets/logo.jpg" alt="شركة العربية التقنية للتدريب | Arab Technical Training Co." />
+          <span class="brand-name" data-ar="العربية التقنية للتدريب" data-en="Arab Technical Training">العربية التقنية للتدريب</span>
+        </a>
+        <p data-ar="تدريب وتعليم واستشارات بخطوات عملية." data-en="Training, education and consulting with practical steps.">تدريب وتعليم واستشارات بخطوات عملية.</p>
+      </div>
+      <nav class="footer-nav" aria-label="روابط سريعة">
+        <a href="#about" data-ar="من نحن" data-en="About">من نحن</a>
+        <a href="#school" data-ar="المدرسة" data-en="School">المدرسة</a>
+        <a href="#vision" data-ar="رؤيتنا" data-en="Vision">رؤيتنا</a>
+        <a href="#services" data-ar="برامجنا" data-en="Programs">برامجنا</a>
+        <a href="#licenses" data-ar="التراخيص" data-en="Licences">التراخيص</a>
+        <a href="#process" data-ar="طريقة العمل" data-en="Process">طريقة العمل</a>
+        <a href="#register" data-ar="التسجيل" data-en="Register">التسجيل</a>
+        <a href="#contact" data-ar="التواصل" data-en="Contact">التواصل</a>
+      </nav>
+      <p class="legal-line" data-ar="العربية التقنية للتدريب — شركة ذات مسؤولية محدودة | سجل تجاري 1835 | بطاقة ضريبية 760/833/141" data-en="Arab Technical Training Co. LLC | Commercial registration 1835 | Tax card 760/833/141">العربية التقنية للتدريب — شركة ذات مسؤولية محدودة | سجل تجاري 1835 | بطاقة ضريبية 760/833/141</p>
+      <p class="copyright">© <span id="year">2026</span> <span data-ar="العربية التقنية للتدريب. جميع الحقوق محفوظة." data-en="Arab Technical Training. All rights reserved.">العربية التقنية للتدريب. جميع الحقوق محفوظة.</span></p>
+    </div>
+  </footer>
+</body>
+</html>
